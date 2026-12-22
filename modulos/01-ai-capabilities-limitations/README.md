@@ -1,18 +1,17 @@
-# Módulo 01 — AI Capabilities & Limitations (~45 min)
+# Módulo 01 — AI Capabilities & Limitations (~20–30 min · Sem projeto)
 
-> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
+> **Fase 1 (Conceitual):** só assistir, ler e absorver os pontos-chave — sem projeto prático aqui.
 
 - **Vídeo curto:** 🇧🇷 [O que a IA faz bem e o que ela faz mal (e quando desconfiar)](https://www.youtube.com/shorts/6jdwUSG7jIU)
 - **Principal:** 🇧🇷 [Elements of AI — Universidade de Helsinque](https://course.elementsofai.com/pt/) *(gratuito, neutro, PT)*
 
-## 🛠️ Micro-Projeto (45 min)
-1. Escolha **6 tarefas reais** da sua rotina (2 criativas/síntese, 2 estruturadas, 2 factuais de alto risco).
-2. Teste todas sem busca web e veja onde a IA acerta e onde inventa com confiança.
-3. Preencha [`mapa-de-limites.md`](./mapa-de-limites.md).
+## 💡 O que levar daqui (Fixação rápida — 5 min)
+- **LLM prevê padrões (tokens), não consulta um banco de fatos:** ele é ótimo para sintetizar, reescrever, estruturar e gerar rascunhos, mas não "sabe" verdades como um banco de dados.
+- **Confiança no tom ≠ verdade:** uma resposta pode soar 100% convincente e ainda assim estar inventada (*alucinação*).
+- **Regra do risco:** quanto maior o impacto de um erro (saúde, dinheiro, lei, números exatos, fatos recentes), maior a exigência de fonte confiável ou revisão humana.
 
 ## ✅ Concluído quando:
-- [ ] 6 experimentos registrados em `mapa-de-limites.md`.
-- [ ] Regras claras de quando delegar, revisar ou exigir fonte.
+- [ ] Vídeo curto assistido e leitura principal concluída.
 
 <details>
 <summary>Quero ir além (Opcional)</summary>

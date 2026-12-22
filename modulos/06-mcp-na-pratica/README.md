@@ -1,19 +1,26 @@
 # Módulo 06 — MCP na Prática (~45 min)
 
-> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
-> Sem programar servidor agora! O objetivo é **plugar 1 MCP pronto** e sentir na prática o que ele destrava.
+> **Regra 1-1-1:** 1 vídeo curto · 1 leitura principal · 1 projeto prático (escolha **1 das 3 opções**).
+> Sem programar servidor agora! O objetivo é **plugar 1 MCP pronto** e ver na prática o que ele destrava.
 
 - **Vídeo curto:** 🇧🇷 [O que é MCP? Explicado em 90 segundos](https://www.youtube.com/shorts/8Dl6LY0YWJk)
 - **Principal:** 🇧🇷 [awesome-mcp-servers — catálogo em PT-BR](https://github.com/punkpeye/awesome-mcp-servers/blob/main/README-pt_BR.md) *(dez/2026)*
 
-## 🛠️ Micro-Projeto (45 min)
-1. Escolha **1 MCP pronto** de uso diário (ex.: Google Drive, Notion, GitHub ou acesso a arquivos locais).
-2. Conecte no seu cliente de IA preferido (Claude, ChatGPT, Antigravity, Cursor, etc.).
-3. Resolva **1 tarefa real** sem copiar e colar dados manualmente e registre em [`diario-mcp.md`](./diario-mcp.md).
+## 🛠️ Projeto Prático — Escolha 1 das 3 opções
+
+- **Opção A — Google Drive ou Notion MCP:** conecte o MCP pronto e peça à IA para localizar **2 documentos seus** e gerar um resumo comparativo sem você abrir nem copiar texto.
+- **Opção B — Filesystem MCP (Pasta Local):** conecte o MCP de arquivos a uma pasta de testes com **5 arquivos** e peça para a IA criar um índice em Markdown ou resumir o conteúdo.
+- **Opção C — GitHub MCP:** conecte o MCP do GitHub ao seu repo `curso-de-ia` e peça à IA para ler seu `README.md`, checar o checklist e sugerir melhorias.
+
+### Passo a passo objetivo
+1. Escolha **1 MCP pronto** no catálogo acima (conforme a opção selecionada).
+2. Conecte no seu cliente de IA revisando as permissões (**prefira somente leitura** no início).
+3. Execute a tarefa em linguagem natural, sem copiar/colar manualmente.
+4. Registre como foi em [`diario-mcp.md`](./diario-mcp.md).
 
 ## ✅ Concluído quando:
-- [ ] 1 MCP pronto conectado e testado em tarefa real.
-- [ ] `diario-mcp.md` preenchido.
+- [ ] 1 MCP pronto conectado com permissões revisadas.
+- [ ] Tarefa real concluída via linguagem natural + [`diario-mcp.md`](./diario-mcp.md) preenchido.
 
 <details>
 <summary>Quero ir além (Opcional)</summary>

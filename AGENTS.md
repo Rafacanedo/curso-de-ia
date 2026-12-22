@@ -4,7 +4,7 @@ Este repositório é um **guia de estudo leve e prático em IA (Project-Based Le
 
 ## Princípios do Repositório
 
-1. **Regra 1-1-1:** Cada módulo tem apenas **1 vídeo curto** + **1 leitura/curso principal** + **1 micro-projeto de 40–60 min**.
+1. **Regra 1-1-1:** Cada módulo tem apenas **1 vídeo curto** + **1 leitura/curso principal**. Na **Fase 1 (módulos 1–2)** não há projeto (só fixação conceitual); nas **Fases 2 e 3 (módulos 3–9)** cada módulo oferece **3 opções objetivas de projeto** (escolha apenas 1, 40–60 min).
 2. **Simplicidade primeiro:** Priorize a solução mais simples que ensina o conceito (ex.: plugar 1 MCP pronto antes de programar um servidor; testar RAG subindo 3 documentos antes de falar de banco vetorial; fazer Evals em planilha antes de código).
 3. **Tool-agnostic:** Prefira padrões abertos (`AGENTS.md`, HTTP/JSON, MCP, Markdown, CSV) e evite amarrar exemplos a um único fornecedor.
 4. **Segurança:** Nunca salve chaves de API, senhas ou dados pessoais reais em arquivos versionados.

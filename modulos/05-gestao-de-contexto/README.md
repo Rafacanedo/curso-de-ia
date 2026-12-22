@@ -1,17 +1,25 @@
 # Módulo 05 — Gestão de Contexto (~40 min)
 
-> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
+> **Regra 1-1-1:** 1 vídeo curto · 1 leitura principal · 1 projeto prático (escolha **1 das 3 opções**).
 > Dúvida sobre tokens ou janela de contexto? Veja o [`GLOSSARIO.md`](../../GLOSSARIO.md).
 
 - **Vídeo curto:** 🇧🇷 [Janela de Contexto: 6 técnicas práticas](https://www.youtube.com/shorts/fVl2PXD-tDw)
 - **Principal:** 🇧🇷 [Prompt Engineering Guide (DAIR.AI) em Português](https://www.promptingguide.ai/pt)
 
-## 🛠️ Micro-Projeto (40 min)
-1. Durante uma conversa longa, pare e preencha [`handoff-template.md`](./handoff-template.md) com apenas o essencial (pode pedir para a própria IA gerar o resumo).
-2. Abra um **chat totalmente novo**, cole/leia apenas o `handoff-template.md` e continue a tarefa sem perder qualidade.
+## 🛠️ Projeto Prático — Escolha 1 das 3 opções
+
+- **Opção A — Handoff de Conversa Longa:** pegue uma conversa real que já ficou longa, gere um resumo usando [`handoff-template.md`](./handoff-template.md), abra um chat novo **só com esse arquivo** e continue a tarefa.
+- **Opção B — Dieta de Contexto (Bruto vs. Curado):** pegue 1 documento longo (10+ páginas ou transcrição) e faça a mesma pergunta duas vezes: enviando tudo bruto vs. enviando só os **2–3 trechos relevantes** com a instrução no início.
+- **Opção C — Dividir 1 Tarefa em 3 Chats Curtos:** execute uma entrega em 3 janelas limpas — **Chat 1** pesquisa/estrutura (`resumo.md`) → **Chat 2** redige usando só `resumo.md` → **Chat 3** revisa como crítico imparcial.
+
+### Passo a passo objetivo
+1. Escolha uma das 3 opções e execute usando um **caso real** da sua rotina.
+2. Salve o resumo utilizado em [`handoff-template.md`](./handoff-template.md) (ou em uma nota rápida nesta pasta).
+3. Anote em **3 linhas** a diferença de clareza/precisão percebida.
 
 ## ✅ Concluído quando:
-- [ ] 1 troca de sessão limpa realizada com sucesso.
+- [ ] Experimento executado com caso real.
+- [ ] Resumo salvo + observação de 3 linhas sobre o impacto na qualidade.
 
 <details>
 <summary>Quero ir além (Opcional)</summary>

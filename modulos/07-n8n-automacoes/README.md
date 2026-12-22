@@ -1,21 +1,26 @@
 # Módulo 07 — n8n: Automações Simples com IA (~60 min)
 
-> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
-> Dúvida sobre **Webhook**, **API** ou **VPS**? Veja o [`GLOSSARIO.md`](../../GLOSSARIO.md) (comece usando n8n Cloud trial ou 1-clique!).
+> **Regra 1-1-1:** 1 vídeo curto · 1 curso rápido · 1 projeto prático (escolha **1 das 3 opções**).
+> Dúvida sobre **Webhook**, **API** ou **VPS**? Veja o [`GLOSSARIO.md`](../../GLOSSARIO.md) (comece com n8n Cloud trial ou 1-clique!).
 
 - **Vídeo curto:** 🇺🇸 [n8n Explained in 60 Seconds](https://www.youtube.com/shorts/zkDPUjdHP3E) *(opção 🇧🇷: [n8n para Devs](https://www.youtube.com/shorts/8UbNRPmTGjk))*
 - **Principal:** 🇺🇸 [n8n Quickstart oficial (grátis)](https://learn.n8n.io/courses/course-v1:n8n+QS101+2026H2/about)
 
-## 🛠️ Micro-Projeto (60 min)
-1. Monte um fluxo de **apenas 3 blocos**:
-   - **Bloco 1 (Gatilho):** Formulário do n8n ou Webhook simples.
-   - **Bloco 2 (IA):** Resume ou classifica o texto enviado.
-   - **Bloco 3 (Saída):** Salva em uma planilha (Google Sheets/Notion) ou envia mensagem (Telegram/E-mail).
-2. Exporte o workflow (sem credenciais/chaves!) como `meu-fluxo-3-blocos.json` nesta pasta.
+## 🛠️ Projeto Prático — Escolha 1 das 3 opções
+
+- **Opção A — Triagem de Formulário / Pedidos:** `Formulário n8n` → `IA classifica (urgente/normal) e resume em 3 bullets` → `Envia alerta por E-mail ou Telegram`.
+- **Opção B — Briefing Automático de Notícias / Conteúdo:** `Agendamento (Schedule)` → `Lê 1 feed RSS ou URL + IA gera resumo de 5 linhas` → `Envia por E-mail ou salva em Planilha`.
+- **Opção C — Captura Inteligente de Ideias / Notas:** `Webhook ou Telegram` → `IA extrai título, categoria e próxima ação` → `Cria nova linha no Google Sheets ou Notion`.
+
+### Passo a passo objetivo
+1. Abra o n8n (Cloud trial ou deploy em 1 clique).
+2. Monte apenas os **3 blocos** da opção escolhida.
+3. Teste de ponta a ponta com **2 entradas reais** e confira a saída.
+4. Exporte o workflow (**sem credenciais/chaves!**) como `meu-fluxo-3-blocos.json` nesta pasta.
 
 ## ✅ Concluído quando:
-- [ ] Fluxo rodou de ponta a ponta pelo menos 1 vez.
-- [ ] Arquivo `.json` exportado sem senhas.
+- [ ] Fluxo testado de ponta a ponta com 2 entradas reais.
+- [ ] Arquivo `meu-fluxo-3-blocos.json` exportado sem senhas nesta pasta.
 
 <details>
 <summary>Quero ir além (Opcional)</summary>
