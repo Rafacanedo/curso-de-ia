@@ -1,0 +1,30 @@
+# Ambiente e segredos
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+.next/
+
+# Bancos vetoriais / dados locais temporários
+*.sqlite
+*.db
+chroma_db/
+.chroma/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
