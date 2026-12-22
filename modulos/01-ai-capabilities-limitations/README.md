@@ -1,22 +1,25 @@
-# Módulo 01 — AI Capabilities & Limitations
+# Módulo 01 — AI Capabilities & Limitations (~45 min)
 
-## 🎯 Objetivo
-Construir um modelo mental preciso sobre o que LLMs fazem muito bem, por que alucinam com confiança e quando exigir verificação ou ferramentas externas.
+> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
 
-## 📱 Vídeos Curtos
-- 🇧🇷 [O que a IA faz bem e o que ela faz mal (e quando desconfiar)](https://www.youtube.com/shorts/6jdwUSG7jIU)
-- 🇧🇷 [Por que a IA inventa com tanta confiança](https://www.youtube.com/shorts/euVRjBznne8)
-- 🇺🇸 [How Do LLMs Actually Work? Next-Token Prediction & Hallucinations](https://www.youtube.com/shorts/FbOrhpk32Zs)
+- **Vídeo curto:** 🇧🇷 [O que a IA faz bem e o que ela faz mal (e quando desconfiar)](https://www.youtube.com/shorts/6jdwUSG7jIU)
+- **Principal:** 🇧🇷 [Elements of AI — Universidade de Helsinque](https://course.elementsofai.com/pt/) *(gratuito, neutro, PT)*
 
-## 🎓 Cursos Gratuitos
-- [AI capabilities and limitations — Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations)
-- [AI Capabilities and Limitations — Coursera / Anthropic](https://www.coursera.org/learn/ai-capabilities-and-limitations)
-
-## 🛠️ Mini-Projeto (1h30)
-1. Escolha 6 tarefas reais (2 criativas/síntese, 2 estruturadas e 2 factuais de alto risco).
-2. Teste sem busca web e depois com busca web / documento-fonte anexado.
+## 🛠️ Micro-Projeto (45 min)
+1. Escolha **6 tarefas reais** da sua rotina (2 criativas/síntese, 2 estruturadas, 2 factuais de alto risco).
+2. Teste todas sem busca web e veja onde a IA acerta e onde inventa com confiança.
 3. Preencha [`mapa-de-limites.md`](./mapa-de-limites.md).
 
-## ✅ Critério de Conclusão ("Done")
-- [ ] 6 experimentos executados e registrados em `mapa-de-limites.md`.
-- [ ] Tabela final de decisão preenchida com exemplos da sua rotina.
+## ✅ Concluído quando:
+- [ ] 6 experimentos registrados em `mapa-de-limites.md`.
+- [ ] Regras claras de quando delegar, revisar ou exigir fonte.
+
+<details>
+<summary>Quero ir além (Opcional)</summary>
+
+- 🇧🇷 Short: [Por que a IA inventa com tanta confiança (alucinação)](https://www.youtube.com/shorts/euVRjBznne8)
+- 🇺🇸 Curso grátis (Claude Academy): [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations)
+- 🇺🇸 Coursera: [AI Capabilities and Limitations](https://www.coursera.org/learn/ai-capabilities-and-limitations)
+- 🎵 Busca no TikTok: `alucinacao IA explicado simples`
+
+</details>

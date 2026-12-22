@@ -1,20 +1,22 @@
-# Módulo 02 — AI Fluency & Anthropic 4D Framework
+# Módulo 02 — AI Fluency & 4D Framework (~45 min)
 
-## 🎯 Objetivo
-Aplicar as 4 competências do **4D Framework** (*Delegation, Description, Discernment, Diligence*) para transformar um fluxo real de trabalho com IA.
+> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
 
-## 📱 Vídeos Curtos
-- 🇺🇸 [AI Fluency: Anthropic's 4Ds](https://www.youtube.com/shorts/H5OcE7uich4)
-- 🇺🇸 [The 4 D's of AI Fluency — Anthropic's Framework](https://www.youtube.com/shorts/40S5BSfHKts)
-- 🇺🇸 [Lesson 2B: The 4D Framework | AI Fluency](https://www.youtube.com/watch?v=W4Ua6XFfX9w)
+- **Vídeo curto:** 🇺🇸 [AI Fluency: Anthropic's 4Ds](https://www.youtube.com/shorts/H5OcE7uich4) *(Delegation, Description, Discernment, Diligence)*
+- **Principal:** 🇺🇸 [AI Fluency Framework (site aberto)](https://aifluencyframework.org/) *(também em curso grátis na [Claude Academy](https://academy.claude.com/courses/ai-fluency-framework-foundations))*
 
-## 🎓 Cursos Gratuitos
-- [AI Fluency: Framework and foundations — Claude Academy](https://academy.claude.com/courses/ai-fluency-framework-foundations)
-- [AI Fluency Framework (documentação oficial)](https://aifluencyframework.org/)
+## 🛠️ Micro-Projeto (45 min)
+1. Escolha **1 tarefa semanal** sua (ex.: resumo de reunião, e-mail importante, estudo de texto).
+2. Aplique os 4Ds no template [`playbook-4d.md`](./playbook-4d.md).
+3. Teste em 1 caso real e anote o que melhorou.
 
-## 🛠️ Mini-Projeto (2h)
-Escolha um processo semanal seu e documente-o em [`playbook-4d.md`](./playbook-4d.md).
+## ✅ Concluído quando:
+- [ ] Playbook 4D preenchido e testado em 1 caso real.
 
-## ✅ Critério de Conclusão ("Done")
-- [ ] Playbook preenchido com os 4Ds.
-- [ ] Testado em 1 caso real com comparação de tempo e qualidade.
+<details>
+<summary>Quero ir além (Opcional)</summary>
+
+- 🇺🇸 Aula oficial curta: [Lesson 2B: The 4D Framework](https://www.youtube.com/watch?v=W4Ua6XFfX9w)
+- 🎵 Busca no TikTok: `Anthropic 4D framework AI fluency`
+
+</details>

@@ -4,4 +4,4 @@
 - [ ] Tarefa atual
 
 ## Próximos passos
-- [ ] Próximo marco
+- [ ] Próximo passo

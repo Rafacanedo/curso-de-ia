@@ -1,8 +1,8 @@
-# CLAUDE.md
+# CLAUDE.md (Ponteiro Opcional)
 
-Leia `AGENTS.md` para regras gerais e comandos do projeto.
+> Use este arquivo apenas se a ferramenta que você estiver usando procurar especificamente por `CLAUDE.md`.
 
-## Mapa Rápido
-- `docs/arquitetura.md` — Decisões de arquitetura e fluxo de dados.
-- `docs/plano.md` — Estado atual do trabalho e próximos passos.
-- `src/` — Código-fonte principal.
+Leia e siga todas as instruções definidas em `AGENTS.md`.
+
+- `docs/arquitetura.md` — Visão rápida de como o projeto funciona.
+- `docs/plano.md` — Estado atual e próximos passos.

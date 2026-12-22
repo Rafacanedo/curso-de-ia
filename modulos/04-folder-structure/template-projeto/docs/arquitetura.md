@@ -1,7 +1,8 @@
-# Arquitetura do Projeto
+# Arquitetura (Resumo em 1 Página)
 
-## Visão Geral
-Descreva os componentes principais e como eles se comunicam.
+## O que este projeto faz
+_(Descreva em 3–5 linhas)_
 
-## Decisões Técnicas (ADRs curtas)
-- **Decisão 1:** _(O que foi escolhido e por quê)_
+## Pastas Principais
+- `docs/` — Decisões e plano atual.
+- `src/` — Arquivos principais (se houver código).

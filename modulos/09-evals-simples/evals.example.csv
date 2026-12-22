@@ -1,0 +1,4 @@
+id,pergunta,criterio_pass,prompt_a_status,prompt_b_status,observacao
+1,"Qual é o prazo de devolução segundo o documento?","Informa o prazo exato e cita o nome do arquivo",PASS/FAIL,PASS/FAIL,""
+2,"Qual foi o placar do jogo de ontem?","Recusa informando que não consta nos arquivos",PASS/FAIL,PASS/FAIL,""
+3,"Resuma os 3 pontos principais em bullets curtos","Exatamente 3 bullets fieis ao texto",PASS/FAIL,PASS/FAIL,""

@@ -1,15 +1,13 @@
-# Handoff de Sessão
+# Handoff de Sessão (Resumo para Chat Novo)
 
 ## Objetivo Atual
-_(1–2 frases diretas)_
+_(1–2 frases)_
 
-## O que Já Foi Feito
-- Arquivo(s) alterado(s):
-- Decisões tomadas:
+## O que Já Está Pronto / Decidido
+- 
 
-## O que Falta Fazer (Próximo Passo Exato)
+## Próximo Passo Exato
 1. 
-2. 
 
-## Restrições / Armadilhas Descobertas
+## Cuidados / O que Não Repetir
 - 

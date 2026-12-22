@@ -1,15 +1,13 @@
-# Comparativo Prático: Claude Code vs. OpenAI Codex vs. Google Antigravity
+# Impressões & Comparativo de Agentes de Código
 
-- **Micro-app escolhido:** _(ex.: Calculadora de custo de tokens de LLM)_
-- **Stack:** _(ex.: HTML/JS ou Python + pytest)_
+- **Micro-app construído:** _(ex.: Checklist de estudos em 1 página)_
 
-| Critério | Claude Code | OpenAI Codex | Google Antigravity |
-| :--- | :--- | :--- | :--- |
-| Qualidade do planejamento | | | |
-| Autonomia para rodar e corrigir testes | | | |
-| Velocidade / consumo de limites | | | |
-| Qualidade do `git diff` gerado | | | |
-| Melhor caso de uso na minha rotina | | | |
+| Critério | Ferramenta principal | Segunda ferramenta (opcional) |
+| :--- | :--- | :--- |
+| Nome (Claude Code / Codex / Antigravity / outra) | | |
+| Clareza do plano antes de editar | | |
+| Qualidade do resultado final | | |
+| Facilidade de uso | | |
 
-## Principais Aprendizados
+## O que aprendi
 - 

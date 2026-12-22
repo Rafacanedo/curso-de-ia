@@ -1,18 +1,18 @@
-# Mapa de Limites & Stress-Test de Alucinação
+# Mapa de Limites & Teste de Alucinação
 
-## 1. Registro dos Experimentos
+## 1. Meus 6 Testes Reais
 
-| # | Tarefa testada | Categoria | Resultado sem fonte/busca | Houve alucinação? | Resultado com fonte/busca |
+| # | Tarefa testada | Tipo | Acertou sem busca/fonte? | Houve alucinação? | O que mudou com fonte/busca |
 | :- | :--- | :--- | :--- | :--- | :--- |
 | 1 | | Criativa / Síntese | | Sim / Não | |
 | 2 | | Criativa / Síntese | | Sim / Não | |
-| 3 | | Estrutura / Extração | | Sim / Não | |
-| 4 | | Estrutura / Extração | | Sim / Não | |
-| 5 | | Alto Risco Factual | | Sim / Não | |
-| 6 | | Alto Risco Factual | | Sim / Não | |
+| 3 | | Estrutura / Resumo | | Sim / Não | |
+| 4 | | Estrutura / Resumo | | Sim / Não | |
+| 5 | | Factual / Alto Risco | | Sim / Não | |
+| 6 | | Factual / Alto Risco | | Sim / Não | |
 
-## 2. Regra Prática para Minha Rotina
+## 2. Minha Regra de Ouro
 
-| Delegar direto (baixo risco) | Delegar com revisão obrigatória | Nunca sem fonte / código / especialista |
+| Delegar direto (baixo risco) | Delegar com revisão rápida | Nunca sem fonte / código / especialista |
 | :--- | :--- | :--- |
 | - | - | - |

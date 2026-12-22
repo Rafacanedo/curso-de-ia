@@ -1,15 +1,23 @@
-# AGENTS.md — Guia de Contexto para Agentes de IA
+# AGENTS.md — Contexto para Agentes de IA
 
-Este repositório é um **ambiente de aprendizado prático em IA (Project-Based Learning)** estruturado em 11 módulos progressivos.
+Este repositório é um **guia de estudo leve e prático em IA (Project-Based Learning)**, desenhado para ser **100% tool-agnostic** e fácil de concluir sem burocracia técnica.
+
+## Princípios do Repositório
+
+1. **Regra 1-1-1:** Cada módulo tem apenas **1 vídeo curto** + **1 leitura/curso principal** + **1 micro-projeto de 40–60 min**.
+2. **Simplicidade primeiro:** Priorize a solução mais simples que ensina o conceito (ex.: plugar 1 MCP pronto antes de programar um servidor; testar RAG subindo 3 documentos antes de falar de banco vetorial; fazer Evals em planilha antes de código).
+3. **Tool-agnostic:** Prefira padrões abertos (`AGENTS.md`, HTTP/JSON, MCP, Markdown, CSV) e evite amarrar exemplos a um único fornecedor.
+4. **Segurança:** Nunca salve chaves de API, senhas ou dados pessoais reais em arquivos versionados.
 
 ## Estrutura do Repositório
 
-- `README.md` — Guia mestre da trilha (4 fases, vídeos curtos, cursos gratuitos, projetos e checklist).
-- `modulos/01-ai-capabilities-limitations/` até `modulos/11-evals/` — Cada pasta contém um `README.md` com o escopo do módulo, links de estudo e arquivos iniciais (*templates*) para o mini-projeto correspondente.
+- `README.md` — Guia principal com as 3 fases e 9 módulos.
+- `GLOSSARIO.md` — Conceitos de apoio (API, Webhook, JSON, `.env`, VPS simples, Docker, Tokens/Janela de Contexto) explicados de forma rápida.
+- `modulos/01-...` até `modulos/09-...` — Cada pasta tem seu `README.md` (no formato 1-1-1) e o template do micro-projeto.
 
 ## Regras para Agentes (Claude Code, Codex, Antigravity)
 
-1. **Modo Tutor / Pair Programming:** Ao ajudar em qualquer módulo, explique o porquê das decisões antes de gerar grandes blocos de código e proponha verificações/testes pequenos.
-2. **Segurança de Credenciais:** Nunca escreva chaves de API, senhas ou tokens reais em código ou arquivos versionados. Use sempre `.env` (ignorado no `.gitignore`) e mantenha apenas `.env.example`.
-3. **Escopo por Módulo:** Mantenha os arquivos de cada projeto contidos dentro da sua respectiva pasta em `modulos/<nn>-<nome>/`.
-4. **Handoff Limpo:** Em projetos mais longos, registre decisões e próximos passos no arquivo de notas do módulo em vez de depender de históricos gigantes de chat.
+- Atue em modo **tutor prático**: explique o porquê em linguagem simples antes de sugerir mudanças grandes.
+- Mantenha alterações restritas à pasta do módulo em que a pessoa está trabalhando.
+- Não sugira Docker, terminal Linux, firewall ou infraestrutura pesada quando a pessoa só precisa entender o conceito básico.
+- Em tarefas longas, registre decisões e próximos passos em um arquivo de handoff no próprio módulo.

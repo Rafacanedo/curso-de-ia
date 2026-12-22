@@ -1,22 +1,23 @@
-# Módulo 04 — Folder Structure (O Sistema de Arquivos como Prompt)
+# Módulo 04 — Folder Structure (~40 min)
 
-## 🎯 Objetivo
-Estruturar pastas e arquivos de contexto (`AGENTS.md`, `CLAUDE.md`, `docs/`, `skills/`) para que qualquer agente de código entenda o projeto desde o primeiro segundo.
+> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
 
-## 📱 Vídeos Curtos
-- 🇧🇷 [A pasta que liga um time de agentes de IA](https://www.youtube.com/shorts/n2vEra-a9D0)
-- 🇺🇸 [Claude Code `.claude` Folder Structure Explained](https://www.youtube.com/shorts/oSHZqnhBVFc)
-- 🇺🇸 [Claude Code Project Structure Explained](https://www.youtube.com/shorts/iI1h1lgvRQo)
-- 🇺🇸 [How to use `CLAUDE.md` and `AGENTS.md` together](https://www.youtube.com/shorts/wObYsulCPEY)
+- **Vídeo curto:** 🇧🇷 [A pasta que liga um time de agentes de IA](https://www.youtube.com/shorts/n2vEra-a9D0)
+- **Principal:** 🇺🇸 [The File System Is the Prompt](https://www.iwoszapar.com/p/the-file-system-is-the-prompt)
 
-## 📖 Guias Recomendados
-- [Claude Code Folder Structure: The File System Is the Prompt](https://www.iwoszapar.com/p/the-file-system-is-the-prompt)
-- [CLAUDE.md Project Context Files — LayerFlow](https://layerflow.dev/blog/claude-code-md-project-context)
-- [Agent Skills — Google Antigravity Docs](https://antigravity.google/docs/skills/)
+## 🛠️ Micro-Projeto (40 min)
+1. Copie e adapte o arquivo universal [`template-projeto/AGENTS.md`](./template-projeto/AGENTS.md) para um projeto seu (funciona em Codex, Antigravity, Cursor, Claude Code e outras ferramentas).
+2. Abra uma **sessão nova** do agente e peça uma tarefa pequena **sem re-explicar** suas regras.
 
-## 🛠️ Mini-Projeto (1h30)
-Personalize a pasta [`template-projeto/`](./template-projeto/) para um projeto real seu e valide abrindo uma sessão nova do agente sem re-explicar a stack.
+## ✅ Concluído quando:
+- [ ] `AGENTS.md` enxuto e claro (máx. ~1 página).
+- [ ] Agente seguiu suas regras em sessão nova.
 
-## ✅ Critério de Conclusão ("Done")
-- [ ] `AGENTS.md` e `CLAUDE.md` enxutos (<120 linhas) e objetivos.
-- [ ] Agente segue convenções e comandos de teste em uma sessão limpa.
+<details>
+<summary>Quero ir além (Opcional)</summary>
+
+- 🇺🇸 Short: [Claude Code `.claude` Folder Structure Explained](https://www.youtube.com/shorts/oSHZqnhBVFc)
+- 🇺🇸 Short: [How to use `CLAUDE.md` and `AGENTS.md` together](https://www.youtube.com/shorts/wObYsulCPEY)
+- 🇺🇸 Docs: [Agent Skills — Google Antigravity](https://antigravity.google/docs/skills/)
+
+</details>

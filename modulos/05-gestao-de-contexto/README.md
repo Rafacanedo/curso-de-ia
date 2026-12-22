@@ -1,23 +1,26 @@
-# Módulo 05 — Gestão de Contexto (Context Engineering)
+# Módulo 05 — Gestão de Contexto (~40 min)
 
-## 🎯 Objetivo
-Gerenciar a janela de contexto como memória de trabalho finita, evitando *context rot* e *lost in the middle* com seleção, compactação, subagentes e handoff em arquivo.
+> **Regra 1-1-1:** 1 vídeo curto · 1 leitura/curso principal · 1 micro-projeto prático.
+> Dúvida sobre tokens ou janela de contexto? Veja o [`GLOSSARIO.md`](../../GLOSSARIO.md).
 
-## 📱 Vídeos Curtos
-- 🇧🇷 [O que é janela de contexto? Por que a IA esquece](https://www.youtube.com/shorts/AAQ7LBRfx2k)
-- 🇧🇷 [Janela de Contexto: 6 técnicas práticas](https://www.youtube.com/shorts/fVl2PXD-tDw)
-- 🇧🇷 [O paradoxo do contexto na IA](https://www.youtube.com/shorts/-6dbb3eUd8M)
-- 🇺🇸 [Context Window Explained: Why LLMs Miss What's in the Middle](https://www.youtube.com/shorts/xiLxNqWkRf0)
-- 🇺🇸 [Context Engineering for AI Agents: 4 Failure Modes (IBM Technology)](https://www.youtube.com/watch?v=BwXremQ-i6I)
+- **Vídeo curto:** 🇧🇷 [Janela de Contexto: 6 técnicas práticas](https://www.youtube.com/shorts/fVl2PXD-tDw)
+- **Principal:** 🇧🇷 [Prompt Engineering Guide (DAIR.AI) em Português](https://www.promptingguide.ai/pt)
 
-## 🎓 Cursos & Leituras
-- [Context Engineering — DeepLearning.AI + Chroma](https://www.deeplearning.ai/courses/context-engineering)
-- [Effective context engineering for AI agents — Anthropic](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+## 🛠️ Micro-Projeto (40 min)
+1. Durante uma conversa longa, pare e preencha [`handoff-template.md`](./handoff-template.md) com apenas o essencial (pode pedir para a própria IA gerar o resumo).
+2. Abra um **chat totalmente novo**, cole/leia apenas o `handoff-template.md` e continue a tarefa sem perder qualidade.
 
-## 🛠️ Mini-Projeto (2h)
-1. Teste uma regra escondida em documento longo bruto vs. contexto curado.
-2. Pratique uma troca de sessão limpa usando [`handoff-template.md`](./handoff-template.md).
+## ✅ Concluído quando:
+- [ ] 1 troca de sessão limpa realizada com sucesso.
 
-## ✅ Critério de Conclusão ("Done")
-- [ ] Comparação documentada de precisão e custo de tokens.
-- [ ] Handoff testado em sessão nova sem perda de contexto.
+<details>
+<summary>Quero ir além (Opcional)</summary>
+
+- 🇧🇷 Short: [O paradoxo do contexto na IA](https://www.youtube.com/shorts/-6dbb3eUd8M)
+- 🇺🇸 Short: [Why LLMs Miss What's in the Middle](https://www.youtube.com/shorts/xiLxNqWkRf0)
+- 🇺🇸 Guia Anthropic: [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- 🇺🇸 IBM Technology: [Context Engineering for AI Agents: 4 Failure Modes](https://www.youtube.com/watch?v=BwXremQ-i6I)
+- 🇺🇸 Curso: [Context Engineering — DeepLearning.AI](https://www.deeplearning.ai/courses/context-engineering)
+- 🇺🇸 Repo (nov/2026): [Agent Skills for Context Engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering)
+
+</details>
